@@ -1,0 +1,41 @@
+.dialogBox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.471);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dialogBoxContent {
+    display: flex;
+    background-color: rgba(254, 254, 254, 0.926);
+    padding: 10px;
+    border-radius: 20px;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    align-items: center;
+}
+
+.list {
+    display: flex;
+    gap: 1rem;
+}
+  
+.list a {
+    padding: 20px;
+    text-decoration: none;
+    color: var(--color-primary-light);
+    font-weight: bold;
+    font-size: 13px;
+}
+  
+.list a:hover,
+.list a.active {
+    color: var(--color-primary-dark);
+    font-weight: bold;
+}

@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+.wrapper {
+    background-color: VAR(--color-white-000);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    font-family: 'Nunito', sans-serif;
+}
+
+.wrapper h1 {
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.bigGroup {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+.group { 
+    align-items: center;
+    display: flex;
+    justify-content: flex-start;
+    gap: 1rem;
+    width: 100%;
+}
+
+.goal {
+    align-items: center;
+}
+
+.label {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 0;
+    margin-top: 1px;
+}
+
+.value {
+    font-size: 17px;
+    margin-bottom: 0;
+    margin-top: 1px;
+}
+
+.goalLabel {
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.goalValue {
+    font-size: 17px;
+    margin-top: 0px;
+}
+
+.recommendWorkoutButton button {
+    background-color: VAR(--color-primary-dark);
+    border: 1px solid VAR(--color-primary-dark);
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.recommendWorkoutButton button:hover {
+    background-color: VAR(--color-primary-light);
+    border: 1px solid VAR(--color-primary-light);
+}

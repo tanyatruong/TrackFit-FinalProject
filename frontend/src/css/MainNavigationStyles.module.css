@@ -1,0 +1,68 @@
+.whiteHeader {
+    align-items: center;
+    background-color: VAR(--color-white-000);
+    max-width: 100%;
+    margin: auto;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    text-align: right;
+}
+
+.grayHeader {
+    background-color: VAR(--color-gray-000);
+    max-width: 100%;
+    margin: auto;
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.list {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+  
+.list a {
+    text-decoration: none;
+    color: var(--color-primary-light);
+    font-weight: bold;
+    text-align: right;
+}
+  
+.list a:hover,
+.list a.active {
+    color: var(--color-primary-dark);
+    font-weight: bold;
+}
+
+.logoImage  img {
+    cursor: pointer;
+    width: 100px;
+}
+
+@media screen and (max-width: 768px) { 
+    .list {
+        flex-direction: column; 
+        align-items: flex-end; 
+        gap: 0.5rem; 
+    }
+
+    .list a {
+        font-size: 1rem;
+        text-align: right;
+    }
+}

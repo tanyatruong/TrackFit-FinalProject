@@ -1,0 +1,63 @@
+.wrapper {
+    background-color: VAR(--color-white-000);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    font-family: 'Nunito', sans-serif;
+}
+
+.wrapper h1 {
+    line-height: 1.2;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem; 
+}
+
+.infoRow {
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center; 
+    gap: 1rem;
+    width: 100%; 
+}
+
+.label {
+    font-weight: bold;
+    text-align: left;
+    min-width: 150px;
+    margin: 0;
+    padding: 0;
+}
+
+.value {
+    text-align: left; 
+    flex: 1; 
+    word-wrap: break-word; 
+    margin: 0;
+    padding: 5px;
+}
+
+.viewWorkoutListButton button {
+    background-color: VAR(--color-primary-dark);
+    border: 1px solid VAR(--color-primary-dark);
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+    font-weight: bold;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.viewWorkoutListButton button:hover {
+    background-color: VAR(--color-primary-light);
+    border: 1px solid VAR(--color-primary-light);
+}

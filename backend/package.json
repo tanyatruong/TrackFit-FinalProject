@@ -1,0 +1,20 @@
+{
+    "name": "trackfit",
+    "version": "1.0.0",
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.2",
+        "express": "^4.19.2",
+        "express-async-errors": "^3.1.1",
+        "jsonwebtoken": "^9.0.2",
+        "mongoose": "^8.8.1",
+        "mysql2": "^3.10.2"
+    },
+    "private": true,
+    "license": "All Rights Reserved",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    }
+}

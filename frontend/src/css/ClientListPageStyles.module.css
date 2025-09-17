@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+.wrapper {
+    background-color: VAR(--color-white-000);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    font-family: 'Nunito', sans-serif;
+}
+
+.list li {
+    align-items: center; 
+    border: 1px dotted VAR(--color-gray-400);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+    justify-content: center;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    text-align: center;
+    width: 250px;
+}
+
+.list p {
+    margin-bottom: 5px;
+    margin-top: 0;
+}
+
+.list button {
+    background-color: VAR(--color-primary-dark);
+    border: 1px dotted VAR(--color-primary-dark);
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+    padding: 10px;
+    width: 150px;
+}
+
+.list button:hover {
+    background-color: VAR(--color-primary-light);
+    border: 1px dotted VAR(--color-primary-light);
+}

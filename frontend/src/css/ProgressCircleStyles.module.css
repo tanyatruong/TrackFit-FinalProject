@@ -1,0 +1,11 @@
+.backCircle {
+    stroke: VAR(--color-primary-dark);
+    fill: none;
+}
+
+.frontCircle {
+    stroke: VAR(--color-primary-light);
+    fill: none;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 0.35s ease;
+}

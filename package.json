@@ -1,0 +1,23 @@
+{
+    "name": "trackfit",
+    "version": "1.0.0",
+    "devDependencies": {
+        "concurrently": "^8.2.2",
+        "sinon": "^19.0.2"
+    },
+    "private": true,
+    "license": "All Rights Reserved",
+    "scripts": {
+        "start": "concurrently \"npm run start_backend\" \"npm run start_frontend\"",
+        "start_backend": "cd backend && npm install && npm start",
+        "start_frontend": "cd frontend && npm install && npm start",
+        
+        "render_start": "npm run build_frontend && npm run start_backend",
+        "build_frontend": "cd frontend && npm install && npm run build",
+        "build": "npm run build_frontend",
+        "deploy": "npm run build_frontend && echo 'Frontend built successfully! Deploy to Vercel or Netlify.'"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0"
+    }
+}
