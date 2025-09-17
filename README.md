@@ -6,7 +6,6 @@ A comprehensive full-stack web application that connects fitness professionals w
 
 ## 🚀 Live Demo
 
-- **Frontend**: [Deploy to Vercel](https://vercel.com)
 - **Backend**: [Deploy to Render](https://render.com)
 - **Database**: MongoDB Atlas
 
@@ -70,10 +69,6 @@ TrackFit/
 
 ## 🚀 Quick Start
 
-### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
-- MongoDB Atlas account
 
 ### Installation
 
@@ -121,109 +116,10 @@ TrackFit/
 - `npm run build` - Build frontend for production
 - `npm run deploy` - Prepare for deployment
 
-### Backend API Endpoints
-
-- `POST /api/auth/login` - User authentication
-- `POST /api/auth/register` - User registration
-- `GET /api/workouts` - Fetch workouts
-- `POST /api/workouts` - Create new workout
-- `GET /api/goalorientedusers` - Client management
-- `GET /api/supportroleusers` - Trainer management
-
-## 👥 Team Collaboration
-
-This project was developed as a **collaborative group effort**, demonstrating:
-- **Team Communication** - Effective coordination and information sharing
-- **Code Collaboration** - Git workflow and merge conflict resolution
-- **Task Distribution** - Efficient work division among team members
-- **Code Review** - Peer review processes and quality assurance
-- **Project Management** - Organizing and completing a full-stack project
-
-## 📊 Database Schema
-
-### Users Collection
-- **Goal-Oriented Users** - Clients with fitness goals
-- **Support Role Users** - Fitness professionals and trainers
-
-### Workouts Collection
-- **Workout Plans** - Complete workout routines
-- **Exercises** - Individual exercises with sets, reps, and descriptions
-- **Assignments** - Client-workout relationships
-
-## 🚀 Deployment
-
-### Backend (Render)
-1. Connect GitHub repository to Render
-2. Set environment variables (MONGO_URI, PORT, NODE_ENV)
-3. Deploy with automatic builds
-
-### Frontend (Vercel)
-1. Import GitHub repository to Vercel
-2. Set build command: `npm run build`
-3. Set output directory: `frontend/build`
-4. Deploy with automatic builds
-
-### Database (MongoDB Atlas)
-1. Create free cluster
-2. Configure network access
-3. Get connection string
-4. Update environment variables
-
-## 🧪 Testing
 
 ### Demo Accounts
 - **Client**: `sarah.client@trackfit.com` / `client123`
 - **Trainer**: `alex.trainer@trackfit.com` / `trainer123`
-
-### Manual Testing
-1. Register new accounts
-2. Test workout creation and assignment
-3. Verify progress tracking
-4. Test responsive design on different devices
-
-## 📈 Performance
-
-- **Build Time**: < 30 seconds
-- **Bundle Size**: Optimized with code splitting
-- **Database**: Efficient queries with proper indexing
-- **Uptime**: 99.9% with cloud hosting
-
-## 🔮 Future Enhancements
-
-- **Real-time Chat** - Communication between trainers and clients
-- **Payment Integration** - Subscription and payment processing
-- **Mobile App** - React Native mobile application
-- **Analytics Dashboard** - Advanced progress tracking and insights
-- **Social Features** - Community features and workout sharing
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👨‍💻 Authors
-
-- **Tanya Truong** - *Full-Stack Development* - [GitHub](https://github.com/tanyatruong)
-- **Team Members** - *Collaborative Development*
-
-## 🙏 Acknowledgments
-
-- React team for the amazing framework
-- MongoDB team for the database solution
-- Vercel and Render for free hosting
-- All contributors and testers
-
-## 📞 Contact
-
-- **Project Link**: [https://github.com/tanyatruong/TrackFit-FinalProject](https://github.com/tanyatruong/TrackFit-FinalProject)
-- **Email**: [your-email@example.com]
 
 ---
 
